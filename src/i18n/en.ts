@@ -389,9 +389,8 @@ export const en: Dictionary = {
       size: "98.5 × 78.5 cm",
       yearLabel: "Year",
       year: "2026",
-      credit: "Artwork: Muhammad Ghusan Azry.",
       view: "View interactive artwork",
-      alt: "KH. Ahmad Dahlan, painting by Muhammad Ghusan Azry",
+      alt: "KH. Ahmad Dahlan paint",
     },
     sourcesTitle: "Information sources",
     sources: [

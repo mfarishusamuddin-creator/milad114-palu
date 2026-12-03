@@ -378,9 +378,8 @@ export const id: Dictionary = {
       size: "98,5 × 78,5 cm",
       yearLabel: "Tahun",
       year: "2026",
-      credit: "Karya: Muhammad Ghusan Azry.",
       view: "Lihat karya interaktif",
-      alt: "Lukisan KH. Ahmad Dahlan karya Muhammad Ghusan Azry",
+      alt: "Lukisan KH. Ahmad Dahlan",
     },
     sourcesTitle: "Sumber informasi",
     sources: [

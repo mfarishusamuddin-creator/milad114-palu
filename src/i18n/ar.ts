@@ -388,9 +388,8 @@ export const ar: Dictionary = {
       size: "98.5 × 78.5 سم",
       yearLabel: "السنة",
       year: "2026",
-      credit: "العمل: محمد غسان أزري.",
       view: "شاهد العمل التفاعلي",
-      alt: "لوحة KH أحمد دهلان للفنان محمد غسان أزري",
+      alt: "لوحة KH أحمد دهلان", 
     },
     sourcesTitle: "مصادر المعلومات",
     sources: [
