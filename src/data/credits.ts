@@ -1,4 +1,4 @@
-import type { LanguageCode } from "@/i18n/types";
+ import type { LanguageCode } from "@/i18n/types";
 
 export type CreditLinkKind =
   | "email"

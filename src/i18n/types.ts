@@ -235,7 +235,6 @@ export type Dictionary = {
       size: string;
       yearLabel: string;
       year: string;
-      credit: string;
       view: string;
       alt: string;
     };
