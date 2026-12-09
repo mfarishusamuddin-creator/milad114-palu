@@ -115,10 +115,6 @@ export function AboutPage({ dict }: { dict: Dictionary }) {
                   </div>
                 </dl>
 
-                <p className="mt-3 text-[0.8rem] text-ink-soft">
-                  {t.artwork.credit}
-                </p>
-
                 <Link
                   href={languagePath(dict.lang)}
                   className="mt-2 inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-navy underline decoration-gold/60 decoration-2 underline-offset-4 transition-colors hover:text-ocean"
